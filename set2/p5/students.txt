@@ -1,0 +1,5 @@
+JKP-001,Jubelle Kate Pridas,IV-BSIT C,92.00
+JKP-002,Liza Mendoza,IV-BSIT C,85.00
+JKP-003,Paolo Garcia,IV-BSIT C,91.00
+JKP-004,Nina Reyes,IV-BSIT C,87.00
+JKP-005,Marco Dela Cruz,IV-BSIT C,90.00
