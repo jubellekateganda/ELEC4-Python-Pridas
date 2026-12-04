@@ -45,3 +45,21 @@ python set1/p4/p4_exceptions.py
 ```
 
 ![P4 handled errors in the terminal](set1/p4/screenshots/p4-handled-errors.png)
+
+## Set 2
+
+| Activity | Description |
+| --- | --- |
+| [P5 — Student Information File System](set2/p5/) | Saves, loads, displays, searches, and updates student records in students.txt. |
+
+### P5 — Run from the repository root
+
+```powershell
+py set2/p5/p5_file_system.py
+```
+
+Choose 1 to add, 2 to display, 3 to search by ID, 4 to update, or 5 to exit. Changes are saved automatically. The text file contains five student records in CSV format.
+
+![P5 saving an average update from 88 to 92](set2/p5/screenshots/P5_UPDATE_SAVED.png)
+
+[Search by ID](set2/p5/screenshots/P5_SEARCH.png) | [Five records after reopening](set2/p5/screenshots/P5_REOPENED.png)
