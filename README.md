@@ -53,6 +53,7 @@ python set1/p4/p4_exceptions.py
 | [P5 — Student Information File System](set2/p5/) | Saves, loads, displays, searches, and updates student records in students.txt. |
 | [P6 — Recursion Toolkit](set2/p6/) | Uses recursive functions for factorial, Fibonacci, sum, and list search. |
 | [P7 — Student Management System with Classes](set2/p7/) | Connects Student, Course, and Enrollment objects with private-average validation. |
+| [P8 — Inheritance and Polymorphism](set2/p8/) | Demonstrates Person, Student, and Teacher with different introductions. |
 
 ### P5 — Run from the repository root
 
@@ -85,3 +86,13 @@ py set2/p7/p7_classes.py
 No input is needed. The demo displays three students, updates Jubelle's average from 88 to 94, and rejects an invalid average. Enrollment connects a Course object with the Student objects.
 
 ![P7 roster before and after an update, with invalid-average validation](set2/p7/screenshots/P7_OUTPUT.png)
+
+### P8 — Run from the repository root
+
+```powershell
+py set2/p8/p8_inheritance.py
+```
+
+No input is needed. Student and Teacher inherit from Person, call super(), and override introduce(). A single list and loop display the different introductions. The four-sentence comment at the bottom explains inheritance and polymorphism.
+
+![P8 Person, Student, and Teacher introductions](set2/p8/screenshots/P8_OUTPUT.png)
