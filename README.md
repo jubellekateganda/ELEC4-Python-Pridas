@@ -52,6 +52,7 @@ python set1/p4/p4_exceptions.py
 | --- | --- |
 | [P5 — Student Information File System](set2/p5/) | Saves, loads, displays, searches, and updates student records in students.txt. |
 | [P6 — Recursion Toolkit](set2/p6/) | Uses recursive functions for factorial, Fibonacci, sum, and list search. |
+| [P7 — Student Management System with Classes](set2/p7/) | Connects Student, Course, and Enrollment objects with private-average validation. |
 
 ### P5 — Run from the repository root
 
@@ -74,3 +75,13 @@ py set2/p6/p6_recursion.py
 Choose 1 for factorial, 2 for Fibonacci, 3 for sum, 4 for search, or 5 to exit. Fibonacci terms start at F(0). The four recursive functions have no loops; comments identify their base cases and recursive calls.
 
 ![P6 sample runs of factorial, Fibonacci, sum, and recursive search](set2/p6/screenshots/P6_ALL_FUNCTIONS.png)
+
+### P7 — Run from the repository root
+
+```powershell
+py set2/p7/p7_classes.py
+```
+
+No input is needed. The demo displays three students, updates Jubelle's average from 88 to 94, and rejects an invalid average. Enrollment connects a Course object with the Student objects.
+
+![P7 roster before and after an update, with invalid-average validation](set2/p7/screenshots/P7_OUTPUT.png)
